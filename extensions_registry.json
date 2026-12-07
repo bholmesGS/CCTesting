@@ -1,0 +1,39 @@
+{
+  "widgets": [
+    {
+      "type": "greeting",
+      "version": "1.0.0",
+      "title": "Greeting",
+      "description": "A widget built with HTML and the Widget SDK.",
+      "category": "custom",
+      "imageSrc": "widgets/greeting/thumbnail.png",
+      "source": {
+        "path": "widgets/greeting/dist",
+        "entry": "content.html"
+      },
+      "configuration": {
+        "properties": [
+          {
+            "name": "title",
+            "type": "text",
+            "label": "Title",
+            "defaultValue": "Greeting",
+            "rules": {
+              "required": true
+            }
+          },
+          {
+            "name": "description",
+            "type": "text",
+            "label": "Description",
+            "defaultValue": "A widget built with HTML and the Widget SDK."
+          }
+        ]
+      },
+      "defaultConfig": {
+        "title": "Greeting",
+        "description": "A widget built with HTML and the Widget SDK."
+      }
+    }
+  ]
+}

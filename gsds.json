@@ -1,0 +1,9 @@
+{
+  "cliVersion": "1.11.1",
+  "templateVersion": 1,
+  "dedupe": {
+    "exclude": [
+      "@angular/*"
+    ]
+  }
+}
