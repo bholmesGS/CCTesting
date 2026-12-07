@@ -14,25 +14,32 @@
       "configuration": {
         "properties": [
           {
-            "name": "title",
+            "name": "greeting_title",
             "type": "text",
-            "label": "Title",
-            "defaultValue": "Greeting",
+            "label": "Heading",
+            "defaultValue": "Brian's Greeting",
             "rules": {
               "required": true
             }
           },
           {
-            "name": "description",
+            "name": "greeting_subtitle",
             "type": "text",
-            "label": "Description",
-            "defaultValue": "A widget built with HTML and the Widget SDK."
+            "label": "Subtext",
+            "defaultValue": "Here's a new description for testing."
+          },
+          {
+            "name": "card_background",
+            "type": "color",
+            "label": "Card Background",
+            "defaultValue": "var(--config-body-background-color, #FFFFFF)"
           }
         ]
       },
       "defaultConfig": {
-        "title": "Greeting",
-        "description": "A widget built with HTML and the Widget SDK."
+        "greeting_title": "Brian's Greeting",
+        "greeting_subtitle": "Here's a new description for testing.",
+        "card_background": "var(--config-body-background-color, #FFFFFF)"
       }
     }
   ]

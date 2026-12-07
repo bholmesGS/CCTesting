@@ -1,32 +1,19 @@
 <style>
-.html-widget-section {
-  padding: 2rem;
-  font-family: "Inter", system-ui, -apple-system, sans-serif;
-  border-radius: 12px;
-  background: hsl(69, 65%, 78%);
-  box-shadow: inset 5px 0 0 0 hsl(69, 68%, 50%), 0 1px 3px rgba(0,0,0,0.10), 0 1px 2px rgba(0,0,0,0.06);
-  color: #1e1e2e;
-  height: 120px;
-  box-sizing: border-box;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-
-.html-widget-title {
-  margin: 0;
-  font-size: 1.25rem;
-  font-weight: 700;
-  letter-spacing: -0.015em;
-}
-
-.html-widget-description {
-  margin: 0.5rem 0 0;
-  font-size: 1rem;
-  line-height: 1.6;
-}
+  .greeting-card {
+    font-family: var(--font-family-sans, Roboto, sans-serif);
+    padding: 24px;
+    border-radius: 8px;
+    background: var(--color-surface-default, #FFFFFF);
+    border: 1px solid var(--color-line-default, #DEDFE2);
+    text-align: center;
+  }
+  .greeting-card h2 { color: var(--color-action-primary-default, #9254D9); margin: 0 0 8px; }
+  .greeting-card p { color: var(--color-content-default, #2B3346); margin: 0; }
 </style>
-<section class="html-widget-section">
-  <h3 class="html-widget-title">Brian's Greeting</h3>
-  <p class="html-widget-description">Here's a new description for testing.</p>
-</section>
+
+<div class="greeting-card">
+  <h2 class="title">Brian's Greeting</h2>
+  <p class="subtitle">Here's a new description for testing.</p>
+</div>
+
+<script type="module" src="app.js"></script>
