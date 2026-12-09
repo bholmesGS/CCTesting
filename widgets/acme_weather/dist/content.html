@@ -1,0 +1,21 @@
+<style>
+  .weather-card {
+    font-family: var(--font-family-sans, Roboto, sans-serif);
+    padding: 24px;
+    border-radius: 8px;
+    background: var(--color-surface-default, #FFFFFF);
+    border: 1px solid var(--color-line-default, #DEDFE2);
+    text-align: center;
+  }
+  .weather-card h2 { color: var(--color-action-primary-default, #9254D9); margin: 0 0 8px; }
+  .weather-card p { color: var(--color-content-default, #2B3346); margin: 0; }
+  .weather-card .weather-note { font-size: 12px; margin-top: 8px; opacity: 0.7; }
+</style>
+
+<div class="weather-card">
+  <h2 class="weather-title">Current weather</h2>
+  <p id="weather-output">Loading...</p>
+  <p id="weather-note" class="weather-note"></p>
+</div>
+
+<script type="module" src="app.js"></script>

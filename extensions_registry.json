@@ -81,6 +81,40 @@
         "guest_message": "Welcome to the community!",
         "show_rank": true
       }
+    },
+    {
+      "type": "acme_weather",
+      "version": "1.0.0",
+      "title": "Acme Weather",
+      "description": "Shows current weather for a city using the Weather API connector.",
+      "category": "custom",
+      "imageSrc": "widgets/acme_weather/thumbnail.png",
+      "source": {
+        "path": "widgets/acme_weather/dist",
+        "entry": "content.html"
+      },
+      "configuration": {
+        "properties": [
+          {
+            "name": "city",
+            "type": "text",
+            "label": "City",
+            "description": "City to show the weather for",
+            "defaultValue": "London"
+          },
+          {
+            "name": "use_visitor_location",
+            "type": "boolean",
+            "label": "Use visitor's location",
+            "description": "Ask the visitor's browser for their location. Falls back to the city above if they decline.",
+            "defaultValue": false
+          }
+        ]
+      },
+      "defaultConfig": {
+        "city": "London",
+        "use_visitor_location": false
+      }
     }
   ],
   "stylesheets": [
