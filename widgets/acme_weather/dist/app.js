@@ -38,7 +38,7 @@ export async function init(sdk) {
 
     try {
       const data = await connectors.execute({
-        permalink: "weather-api",
+        permalink: "weather-api-brian",
         method: "GET",
         queryParams: { q: query },
       });
