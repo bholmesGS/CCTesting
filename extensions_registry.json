@@ -75,6 +75,11 @@
       "path": "scripts/auth-test/script.js",
       "rules": [
         {
+          "field": "slug",
+          "operator": "eq",
+          "value": "brianstest"
+        },
+        {
           "field": "authenticated",
           "operator": "eq",
           "value": "true"
