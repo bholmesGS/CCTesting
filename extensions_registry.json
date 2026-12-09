@@ -42,5 +42,36 @@
         "card_background": "var(--config-body-background-color, #FFFFFF)"
       }
     }
+  ],
+  "stylesheets": [
+    {
+      "name": "page-test",
+      "path": "stylesheets/page-test/style.css",
+      "rules": [
+        {
+          "field": "slug",
+          "operator": "eq",
+          "value": "brianstest"
+        }
+      ],
+      "placement": "head"
+    }
+  ],
+  "scripts": [
+    {
+      "name": "auth-test",
+      "path": "scripts/auth-test/script.js",
+      "rules": [
+        {
+          "field": "authenticated",
+          "operator": "eq",
+          "value": "true"
+        }
+      ],
+      "placement": "head",
+      "attributes": {
+        "type": "module"
+      }
+    }
   ]
 }
