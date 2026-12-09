@@ -42,5 +42,22 @@
         "card_background": "var(--config-body-background-color, #FFFFFF)"
       }
     }
+  ],
+  "stylesheets": [
+    {
+      "name": "external-font",
+      "path": "https://cdn.jsdelivr.net/npm/font.css",
+      "placement": "head"
+    }
+  ],
+  "scripts": [
+    {
+      "name": "gtag",
+      "path": "https://cdn.jsdelivr.net/npm/gtag.js",
+      "placement": "head",
+      "attributes": {
+        "async": ""
+      }
+    }
   ]
 }
