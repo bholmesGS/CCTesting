@@ -55,6 +55,18 @@
         }
       ],
       "placement": "head"
+    },
+    {
+      "name": "homepage-test",
+      "path": "stylesheets/homepage-test/style.css",
+      "rules": [
+        {
+          "field": "page",
+          "operator": "eq",
+          "value": "homepage"
+        }
+      ],
+      "placement": "head"
     }
   ],
   "scripts": [

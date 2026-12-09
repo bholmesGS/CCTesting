@@ -1,0 +1,5 @@
+/* Page-targeting test: only loads on the community homepage. */
+body {
+  outline: 4px dashed #e8710a;
+  outline-offset: -8px;
+}
