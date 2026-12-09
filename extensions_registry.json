@@ -41,6 +41,46 @@
         "greeting_subtitle": "Here's a new description for testing.",
         "card_background": "var(--config-body-background-color, #FFFFFF)"
       }
+    },
+    {
+      "type": "acme_welcome",
+      "version": "1.0.0",
+      "title": "Acme Welcome",
+      "description": "Greets the signed-in member by name, with their rank and badge count.",
+      "category": "custom",
+      "imageSrc": "widgets/acme_welcome/thumbnail.png",
+      "source": {
+        "path": "widgets/acme_welcome/dist",
+        "entry": "content.html"
+      },
+      "configuration": {
+        "properties": [
+          {
+            "name": "welcome_prefix",
+            "type": "text",
+            "label": "Greeting for members",
+            "description": "Shown before the member's username, for example: Welcome back",
+            "defaultValue": "Welcome back"
+          },
+          {
+            "name": "guest_message",
+            "type": "text",
+            "label": "Message for guests",
+            "defaultValue": "Welcome to the community!"
+          },
+          {
+            "name": "show_rank",
+            "type": "boolean",
+            "label": "Show the member's rank",
+            "defaultValue": true
+          }
+        ]
+      },
+      "defaultConfig": {
+        "welcome_prefix": "Welcome back",
+        "guest_message": "Welcome to the community!",
+        "show_rank": true
+      }
     }
   ],
   "stylesheets": [
