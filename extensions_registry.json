@@ -114,7 +114,11 @@
       "defaultConfig": {
         "city": "London",
         "use_visitor_location": false
-      }
+      },
+      "containers": [
+        "Left container",
+        "Full width"
+      ]
     },
     {
       "type": "acme_team",
@@ -180,7 +184,11 @@
         "ranking": "points",
         "role_ids": "",
         "count": "5"
-      }
+      },
+      "containers": [
+        "Sidebar",
+        "Full width"
+      ]
     }
   ],
   "stylesheets": [
