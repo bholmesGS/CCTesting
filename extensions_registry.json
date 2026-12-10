@@ -115,6 +115,72 @@
         "city": "London",
         "use_visitor_location": false
       }
+    },
+    {
+      "type": "acme_team",
+      "version": "1.0.0",
+      "title": "Acme Team",
+      "description": "Shows top contributors (by points, replies or topics) or recently active members, using the Web SDK.",
+      "category": "custom",
+      "imageSrc": "widgets/acme_team/thumbnail.png",
+      "source": {
+        "path": "widgets/acme_team/dist",
+        "entry": "content.html"
+      },
+      "configuration": {
+        "properties": [
+          {
+            "name": "heading",
+            "type": "text",
+            "label": "Heading",
+            "defaultValue": "Top contributors"
+          },
+          {
+            "name": "ranking",
+            "type": "select",
+            "label": "Rank members by",
+            "defaultValue": "points",
+            "options": [
+              {
+                "value": "points",
+                "label": "Points"
+              },
+              {
+                "value": "replies",
+                "label": "Replies"
+              },
+              {
+                "value": "topics",
+                "label": "Topics created"
+              },
+              {
+                "value": "lastVisit",
+                "label": "Most recently active"
+              }
+            ]
+          },
+          {
+            "name": "role_ids",
+            "type": "text",
+            "label": "Role IDs",
+            "description": "Comma-separated main role IDs from your community's Roles settings. Leave blank to include everyone.",
+            "defaultValue": ""
+          },
+          {
+            "name": "count",
+            "type": "text",
+            "label": "How many to show",
+            "description": "1 to 20",
+            "defaultValue": "5"
+          }
+        ]
+      },
+      "defaultConfig": {
+        "heading": "Top contributors",
+        "ranking": "points",
+        "role_ids": "",
+        "count": "5"
+      }
     }
   ],
   "stylesheets": [

@@ -1,0 +1,24 @@
+<style>
+  .team-card {
+    font-family: var(--font-family-sans, Roboto, sans-serif);
+    padding: 24px;
+    border-radius: 8px;
+    background: var(--color-surface-default, #FFFFFF);
+    border: 1px solid var(--color-line-default, #DEDFE2);
+  }
+  .team-card h2 { color: var(--color-action-primary-default, #9254D9); margin: 0 0 12px; text-align: center; }
+  .team-list { list-style: none; margin: 0; padding: 0; }
+  .team-list li { padding: 8px 0; border-top: 1px solid var(--color-line-default, #DEDFE2); color: var(--color-content-default, #2B3346); }
+  .team-list li:first-child { border-top: 0; }
+  .team-list a { color: var(--color-action-primary-default, #9254D9); text-decoration: none; font-weight: 600; }
+  .team-rank { opacity: 0.7; font-size: 13px; margin-left: 8px; }
+  .team-status { text-align: center; color: var(--color-content-default, #2B3346); margin: 0; }
+</style>
+
+<div class="team-card">
+  <h2 class="team-title">Top contributors</h2>
+  <p class="team-status">Loading...</p>
+  <ul class="team-list"></ul>
+</div>
+
+<script type="module" src="app.js"></script>
